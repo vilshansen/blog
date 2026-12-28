@@ -1,6 +1,6 @@
 ---
 title: "NHibernate DBMS-agnostic Escaping of LIKE Clauses"
-date: 2025-05-31 # Adjust to original post date if desired
+date: 2020-05-31 # Adjust to original post date if desired
 draft: false
 tags: ["dotnet", "nhibernate", "sql", "oracle", "mssql"]
 summary: "How MSSQL and Oracle handle escaping special characters in SQL LIKE clauses—and where NHibernate falls short."
