@@ -4,6 +4,10 @@ title = "Peter Vils Hansen"
 theme = "PaperMod"
 copyright = '© 2026 Peter Vils Hansen · Prose: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA</a> · Code: <a href="https://opensource.org/licenses/MIT">MIT</a>'
 
+[params.homeInfoParams]
+  Title = "Peter Vils Hansen"
+  Content = "Software developer writing about security, cryptography, and minimalist tooling, plus the occasional photograph, detour into sci-fi, genealogy, and dark beer."
+
 [params]
   author = "Your Name"
   ShowReadingTime = false
