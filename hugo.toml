@@ -1,4 +1,7 @@
-baseURL = "https://vilshansen.github.io" # omit <repo>/ if using <username>.github.io locale = "en-us" title = "Your Name" theme = "PaperMod"
+baseURL = "https://vilshansen.github.io"
+locale = "en-us" 
+title = "Your Name"
+theme = "PaperMod"
 copyright = '© 2026 Peter Vils Hansen · Prose: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA</a> · Code: <a href="https://opensource.org/licenses/MIT">MIT</a>'
 
 [params]
