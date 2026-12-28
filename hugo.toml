@@ -1,0 +1,23 @@
+baseURL = "https://vilshansen.github.io" # omit <repo>/ if using <username>.github.io
+locale = "en-us"
+title = "Your Name"
+theme = "PaperMod"
+
+[params]
+  author = "Your Name"
+  ShowReadingTime = false
+  ShowShareButtons = false
+
+[[menu.main]]
+  name = "Posts"
+  url = "/posts/"
+  weight = 10
+[[menu.main]]
+  name = "Archive"
+  url = "/archives/"
+  weight = 20
+[[menu.main]]
+  name = "About"
+  url = "/about/"
+  weight = 30
+
