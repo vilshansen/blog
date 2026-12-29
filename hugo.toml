@@ -1,28 +1,78 @@
-baseURL = "https://vilshansen.github.io"
-locale = "en-us" 
+baseURL = "https://vilshansen.github.io/blog/"
+locale = "da"
 title = "Peter Vils Hansen"
 theme = "PaperMod"
-copyright = '© 2026 Peter Vils Hansen · Prose: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA</a> · Code: <a href="https://opensource.org/licenses/MIT">MIT</a>'
 
-[params.homeInfoParams]
-  Title = "Peter Vils Hansen"
-  Content = "Software developer writing about security, cryptography, and minimalist tooling, plus the occasional photograph, detour into sci-fi, genealogy, and dark beer."
+enableRobotsTXT = true
+buildDrafts = false
+buildFuture = false
+buildExpired = false
+
+[pagination]
+  pagerSize = 10
 
 [params]
-  author = "Your Name"
-  ShowReadingTime = false
+  env = "production"
+  title = "Peter Vils Hansen"
+  description = "Noter om IT-sikkerhed, software, gode øl, natur og alt derimellem."
+  author = "Peter Vils Hansen"
+  defaultTheme = "dark"
+#  disableThemeToggle = true
+
+  ShowReadingTime = true
   ShowShareButtons = false
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = false
+  ShowCodeCopyButtons = true
+  ShowWordCount = false
+  ShowRssButtonInSectionTermList = true
+  UseHugoToc = true
+  ShowToc = true
+  TocOpen = false
+
+[params.homeInfoParams]
+  Title = "Hej, jeg hedder Peter"
+  Content = "Jeg arbejder med softwareudvikling til daglig og bruger en god del af min fritid på at nørde praktisk IT-sikkerhed, applied cryptography og holdbare værktøjer uden unødigt fyld. Ud over det tekniske sætter jeg pris på en mørk porter, klassisk sci-fi og et godt stykke natur i og omkring Silkeborg. Bloggen her er mit digitale noteskab til stort og småt, der er værd at vende tilbage til."
+
+[[params.socialIcons]]
+  name = "github"
+  url = "https://github.com/vilshansen"
+
+[[params.socialIcons]]
+  name = "rss"
+  url = "index.xml"
+
+[[params.socialIcons]]
+  name = "email"
+  url = "mailto:peter@vilshansen.dk"
+
+[params.fuseOpts]
+  isCaseSensitive = false
+  shouldSort = true
+  location = 0
+  distance = 1000
+  threshold = 0.4
+  minMatchCharLength = 0
+  keys = ["title", "permalink", "summary", "content"]
 
 [[menu.main]]
-  name = "Posts"
-  url = "/posts/"
+  identifier = "archives"
+  name = "Arkiv"
+  url = "archives/"
   weight = 10
+
 [[menu.main]]
-  name = "Archive"
-  url = "/archives/"
+  identifier = "tags"
+  name = "Tags"
+  url = "tags/"
   weight = 20
+
 [[menu.main]]
-  name = "About"
-  url = "/about/"
+  identifier = "search"
+  name = "Søg"
+  url = "search/"
   weight = 30
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
 

@@ -1,0 +1,33 @@
+/* === LYST TEMA (varmt papir & skovgrøn) === */
+:root {
+  --main-width: 740px;
+  --theme: #f8f7f4;
+  --entry: #ffffff;
+  --primary: #1f2922;
+  --secondary: #5a655e;
+  --tertiary: #e6e4de;
+  --content: #2b322d;
+  --code-block-bg: #1e2421;
+  --code-bg: #eceae4;
+  --border: #dfddd6;
+  --accent: #1e5f45;
+  --accent-hover-text: #f8f7f4;
+}
+
+/* === MØRKT TEMA (oldschool grøn/sort terminal, nedtonet) === */
+:root[data-theme="dark"],
+:root.dark,
+body.dark {
+  --theme: #0b0e0b;
+  --entry: #101510;
+  --primary: #4ecb71;
+  --secondary: #5a9e6a;
+  --tertiary: #1c2b1c;
+  --content: #a8d8b0;
+  --code-block-bg: #050705;
+  --code-bg: #162216;
+  --border: #1e331e;
+  --accent: #3fb950;
+  --accent-hover-text: #050705;
+}
+
