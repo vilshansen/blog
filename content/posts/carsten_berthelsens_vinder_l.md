@@ -10,7 +10,7 @@ Hvis du nogensinde har set [Carsten Berthelsen på YouTube](https://www.youtube.
 
 Herunder har jeg samlet min egen lille huskeliste over de øl, Carsten har kåret som vindere eller "bedst til prisen" i forskellige kategorier, samt de stærkeste alternativer. Praktisk, når man står foran ølhylden fredag eftermiddag og gerne vil slippe for at gætte sig frem. Skål!
 
-# Carstens vinderøl / bedste til prisen i forskellige kategorier
+## Carstens vinderøl / bedste til prisen i forskellige kategorier
 
 | Type / Kategori | Vinder | Alternativ(er) |
 | --- | --- | --- |
