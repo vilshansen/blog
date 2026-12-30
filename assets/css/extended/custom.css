@@ -128,3 +128,15 @@ body.dark {
 [data-theme="dark"] .callout-caution .callout-title,
 .dark .callout-caution .callout-title { color: #fca5a5; }
 
+/* === EDIT LINK (matches top nav links: Arkiv, Tags, Søg) === */
+.post-meta a[href*="github.com"] {
+  color: var(--primary);
+  text-decoration: none;
+  border-bottom: none;
+  box-shadow: none;
+  opacity: 1;
+}
+
+.post-meta a[href*="github.com"]:hover {
+  text-decoration: none;
+}
