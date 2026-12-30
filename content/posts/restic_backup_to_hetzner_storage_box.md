@@ -8,7 +8,7 @@ summary: "Kort kommando-reference til opsætning, backup, verificering og oprydn
 
 En kort oversigt over kommandoerne til at sætte `restic` op imod en Hetzner Storage Box over SFTP.
 
-### 0. Setup (én gang)
+## 0. Setup (én gang)
 
 ```bash
 mkdir -p $HOME/.config/restic
@@ -17,13 +17,13 @@ export RESTIC_PASSWORD_FILE="$HOME/.config/restic/password"
 export RESTIC_REPOSITORY="sftp:uXXXXXX@uXXXXXX.your-storagebox.de:23/backups"
 ```
 
-### 1. Initialiser repository (én gang)
+## 1. Initialiser repository (én gang)
 
 ```bash
 restic init
 ```
 
-### 2. Kør første backup
+## 2. Kør første backup
 
 ```bash
 restic backup /etc \
@@ -32,7 +32,7 @@ restic backup /etc \
   --tag initial
 ```
 
-### 2.1 Følgende backups (sørg for at bruge samme sti til data)
+## 2.1 Følgende backups (sørg for at bruge samme sti til data)
 
 ```bash
 restic backup /etc \
@@ -40,7 +40,7 @@ restic backup /etc \
   --exclude="*.tmp"
 ```
 
-### 3. Verificér snapshot og repository
+## 3. Verificér snapshot og repository
 
 ```bash
 restic snapshots
