@@ -32,7 +32,7 @@ buildExpired = false
 
 [params.homeInfoParams]
   Title = "Hej, jeg hedder Peter"
-  Content = "Jeg arbejder med softwareudvikling til daglig og bruger en god del af min fritid på at nørde praktisk IT-sikkerhed, applied cryptography og holdbare værktøjer uden unødigt fyld. Ud over det tekniske sætter jeg pris på en mørk porter, klassisk sci-fi og et godt stykke natur i og omkring Silkeborg. Bloggen her er mit digitale noteskab til stort og småt, der er værd at vende tilbage til."
+  Content = "Jeg arbejder med softwareudvikling til daglig og bruger en god del af min fritid på at nørde praktisk IT-sikkerhed, anvendt kryptografi og holdbare værktøjer uden unødigt fyld. Ud over det tekniske sætter jeg pris på en mørk porter, klassisk sci-fi og et godt stykke natur i og omkring Silkeborg. Bloggen her er min digitale notesbog til stort og småt, der er værd at vende tilbage til."
 
 [[params.socialIcons]]
   name = "github"

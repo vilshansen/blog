@@ -14,7 +14,7 @@ cover:
 ---
 
 > [!NOTE]
-> Dette er et indlæg udelukkende lavet for at lege lidt med Hugos indbyggede funktioner. Teksten er 100% skrevet af AI, og den dårlige humor kan kun tilskrives undertegnede.*
+> Dette er et indlæg udelukkende lavet for at lege lidt med Hugos indbyggede funktioner. Teksten er 100% skrevet af AI, og den dårlige humor kan kun tilskrives undertegnede.
 
 Louie: et storslået, solbagt brød af orange pels, der behandler tyngdekraften som et personligt forslag og bevidsthed som en valgfri sidemission. I øjeblikket kører han på svimlende nul hjerneceller og har modigt forpligtet sig til en 16-timers vagt med at holde sofapuden nede — udelukkende for husstandens sikkerhed, naturligvis. Lad dig ikke narre af den bløde, rytmiske snorken eller den lejlighedsvise rykken i poten; Louie sover ikke bare, han drømmer intenst om snacks, han ikke engang har spist endnu.
 
