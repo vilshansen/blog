@@ -45,7 +45,7 @@ Pludselig knirker et gulvbræt i det fjerne. Mennesket nærmer sig. Et flygtigt 
 
 Nej. I stedet positionerer han sig selv i den legendariske rejestilling, hvor han gemmer snuden under sin egen pote for at lukke eftermiddagens barske realiteter ude.
 
-I morgen vil han vågne for at kræve føde — højlydt og på et fuldstændig urimeligt tidspunkt. Men for nu er sofaen sikret. Og Louie? Han sover videre.
+Senere vil han vågne for at kræve føde — højlydt og på et fuldstændig urimeligt tidspunkt. Men for nu er sofaen sikret. Og Louie? Han sover videre.
 
 # Køkkenets udkant klokken tre minutter i seks
 
