@@ -14,7 +14,25 @@
   --accent-hover-text: #f8f7f4;
 }
 
+/* === MØRKT TEMA (80'er amber/ravfarvet CRT-terminal) === */
+:root[data-theme="dark"],
+:root.dark,
+body.dark {
+  --theme: #140e07;            /* dyb, varm mørkebrun baggrund */
+  --entry: #1d150b;            /* let løftet brun til indlægskort */
+  --primary: #e09f3e;          /* blød ravfarvet/brun-gul til overskrifter */
+  --secondary: #a67c37;        /* dæmpet okker til dato, læsetid og metadata */
+  --tertiary: #332412;         /* skillelinjer og rammer */
+  --content: #e3c898;          /* varm, letlæselig sand/amber til brødtekst */
+  --code-block-bg: #0c0804;    /* næsten sortbrun kodeblok */
+  --code-bg: #261b0e;          /* mørk amber inline-kode */
+  --border: #3d2b15;           /* tydelig, varm kant på kort */
+  --accent: #f2a93b;           /* klar amber til links og hover */
+  --accent-hover-text: #140e07;
+}
+
 /* === MØRKT TEMA (oldschool grøn/sort terminal, nedtonet) === */
+/*
 :root[data-theme="dark"],
 :root.dark,
 body.dark {
@@ -30,6 +48,7 @@ body.dark {
   --accent: #3fb950;
   --accent-hover-text: #050705;
 }
+*/
 
 /* Base callout */
 .callout {
