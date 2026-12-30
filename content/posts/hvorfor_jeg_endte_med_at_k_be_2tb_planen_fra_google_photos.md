@@ -7,7 +7,7 @@ summary: "Mine overvejelser igennem processen med at opbevare ca. 300 GB og over
 ---
 
 > [!TIP]
-> *Update 8-6-2026: Google har introduceret muligheden for at købe 400 GB plads i forbindelse med at Google One er blevet omdøbt til Google AI Plus. Den koster kun 40,- kr pr. måned (eller 400,- pr. år, dvs. 2 mdr. gratis) i stedet for 79,- kr pr. måned (eller 799,- pr. år).*
+> *Opdatering 8-jun-2026: Google har introduceret muligheden for at købe 400 GB plads i forbindelse med at Google One er blevet omdøbt til Google AI Plus. Det koster kun 40,- kr pr. måned (eller 400,- pr. år, dvs. 2 mdr. gratis) i stedet for 79,- kr pr. måned (eller 799,- pr. år).*
 
 Jeg har i de sidste par uger prøvet at gentænke, hvordan jeg bedst opbevarer mine digitale filer, herunder både dokumenter og billeder, som i alt fylder cirka 300 GB. Mine primære mål har været bekvemmelighed, datasikkerhed og muligheden for at lave en lokal sikkerhedskopi.
 
