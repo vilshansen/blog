@@ -6,7 +6,8 @@ tags: ["backup", "google-photos", "privacy", "storage"]
 summary: "Mine overvejelser igennem processen med at opbevare ca. 300 GB og over 50.000 billeder, hvilke tjenester jeg afprøvede undervejs, og hvorfor jeg i sidste ende valgte Google Photos."
 ---
 
-*Update 8-6-2026: Google har introduceret en 400 GB plan i forbindelse med at Google One er blevet omdøbt til Google AI Plus. Den koster kun 40,- kr pr. måned (400,- pr. år) i stedet for 79,- kr pr. måned (799,- pr. år).*
+> [!NOTE]
+> *Update 8-6-2026: Google har introduceret en 400 GB plan i forbindelse med at Google One er blevet omdøbt til Google AI Plus. Den koster kun 40,- kr pr. måned (400,- pr. år) i stedet for 79,- kr pr. måned (799,- pr. år).*
 
 Jeg har i de sidste par uger prøvet at gentænke, hvordan jeg bedst opbevarer mine digitale filer, herunder både dokumenter og billeder, i alt cirka 300 GB. Mine primære mål har været bekvemmelighed og datasikkerhed.
 
