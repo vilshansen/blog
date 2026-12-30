@@ -18,9 +18,7 @@ Journalist og tv-vært Anders Agger har fået en håndskrevet seddel med syv pun
 
 Sedlen er fundet i en grøftekant i udkanten af Aarhus, og det sender Anders Agger ud på en jagt efter den, der har skrevet sedlen, men også på hvad det vil sige at have en livskrise.
 
-> Så fandt vi ham: En strejfer, der havde tabt sin pepseddel under en tissetår.  
-> Han viste os, at hvis ikke du kan sige det hele højt til nogen, kan du bare skrive det højt til dig selv.  
-> Og så forstår vi, at dyngen med vasketøj og ensomhed faktisk gerne må hænges til tørre, så andre kan se det.  
+> *Så fandt vi ham: En strejfer, der havde tabt sin pepseddel under en tissetår. Han viste os, at hvis ikke du kan sige det hele højt til nogen, kan du bare skrive det højt til dig selv. Og så forstår vi, at dyngen med vasketøj og ensomhed faktisk gerne må hænges til tørre, så andre kan se det.*
 
 *Anders Agger, Indefra, sæson 8 afsnit 10*
 
