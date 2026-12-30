@@ -41,9 +41,9 @@ Se godt efter. Et pludseligt, ufrivilligt ryk i den venstre knurhår. Det er et 
 
 Pludselig knirker et gulvbræt i det fjerne. Mennesket nærmer sig. Et flygtigt sekund ser det ud til, at Louie vil vågne. Ét øre drejer sig — blot en brøkdel af en centimeter — mod lyden. Vil han rejse sig for at forsvare sin pude?
 
-# Den omvendte rejemaneuvre
+# Rejestillingen
 
-Nej. I stedet udfører han den legendariske rejemaneuvre, hvor han gemmer snuden under sin egen pote for at lukke eftermiddagens barske realiteter ude.
+Nej. I stedet positionerer han sig selv i den legendariske rejestilling, hvor han gemmer snuden under sin egen pote for at lukke eftermiddagens barske realiteter ude.
 
 I morgen vil han vågne for at kræve føde — højlydt og på et fuldstændig urimeligt tidspunkt. Men for nu er sofaen sikret. Og Louie? Han sover videre.
 
