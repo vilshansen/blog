@@ -8,20 +8,22 @@ ShowToc: true
 TocOpen: false
 cover:
   image: "orange-cat-sleeping.jpg"
-  alt: "Orange cat sleeping"
+  alt: "Louie napping hard"
   caption: "Louie, hard at work holding down the sofa for the safety of the household."
   relative: false
 ---
 
 > [!NOTE]
-> Dette er et indlæg udelukkende lavet for at lege lidt med Hugos indbyggede funktioner. Teksten er 100% skrevet af AI, og den dårlige humor kan kun tilskrives undertegnede.
+> Dette er et indlæg udelukkende lavet for at lege lidt med Hugos indbyggede funktioner. Teksten er 100% skrevet af AI, 
+> og den dårlige humor kan kun tilskrives undertegnede.
 
 Louie: et storslået, solbagt brød af orange pels, der behandler tyngdekraften som et personligt forslag og bevidsthed som en valgfri sidemission. I øjeblikket kører han på svimlende nul hjerneceller og har modigt forpligtet sig til en 16-timers vagt med at holde sofapuden nede — udelukkende for husstandens sikkerhed, naturligvis. Lad dig ikke narre af den bløde, rytmiske snorken eller den lejlighedsvise rykken i poten; Louie sover ikke bare, han drømmer intenst om snacks, han ikke engang har spist endnu.
 
 > [!WARNING]
-> Forsøg ikke at flytte ham, mens han ligger i *rejestilling*..
+> Forsøg ikke at flytte ham, mens han ligger i rejestilling.
 
 <!--more-->
+
 # Dagligstuesofaen kvart over to
 
 Her, i det ubarmhjertige terræn i dagligstuesofaen, møder vi et af naturens mest formidable, og dybt vandrette, væsener.
@@ -45,11 +47,11 @@ Nej. I stedet udfører han den legendariske rejemaneuvre, hvor han gemmer snuden
 
 I morgen vil han vågne for at kræve føde — højlydt og på et fuldstændig urimeligt tidspunkt. Men for nu er sofaen sikret. Og Louie? Han sover videre.
 
-# Køkkenets udkant — kl. 17.47
+# Køkkenets udkant klokken tre minutter i seks
 
 Solen begynder at dale under vindueskarmen og kaster lange, dramatiske skygger hen over linoleums­gulvet. I otte timer har dagligstuesofaen været låst i en tilstand af absolut stilstand.
 
-Og så — et mirakel af biologisk timing.
+Og så: Et mirakel af biologisk timing.
 
 Uden hjælp fra et armbåndsur, en kalender eller en eneste funktionel synapse ringer en ur­gammel intern alarm inde i Louies hoved. Aftensmaden er officielt tre minutter væk. Hvilket ifølge kattelovgivningen betyder, at han allerede er ved at sulte ihjel.
 
