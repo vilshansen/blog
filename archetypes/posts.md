@@ -1,5 +1,5 @@
 ---
-title: "{{ replace .File.ContentBaseName "-" " " | title }}"
+title: "{{ replace (path.Base .File.Dir) "-" " " | title }}"
 date: {{ .Date }}
 draft: true
 tags: []

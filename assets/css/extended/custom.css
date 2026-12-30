@@ -31,3 +31,81 @@ body.dark {
   --accent-hover-text: #050705;
 }
 
+/* Base callout */
+.callout {
+  margin: 1.5rem 0;
+  padding: 1rem 1.25rem;
+  border-left: 4px solid;
+  border-radius: 0 6px 6px 0;
+}
+
+.callout-title {
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.35rem;
+}
+
+.callout-content p:last-child {
+  margin-bottom: 0;
+}
+
+/* Light mode colors */
+.callout-note {
+  background: #eff6ff;
+  border-color: #3b82f6;
+}
+.callout-note .callout-title { color: #1d4ed8; }
+
+.callout-tip {
+  background: #f0fdf4;
+  border-color: #22c55e;
+}
+.callout-tip .callout-title { color: #15803d; }
+
+.callout-warning {
+  background: #fffbeb;
+  border-color: #f59e0b;
+}
+.callout-warning .callout-title { color: #b45309; }
+
+.callout-caution {
+  background: #fef2f2;
+  border-color: #ef4444;
+}
+.callout-caution .callout-title { color: #b91c1c; }
+
+/* Dark mode colors (supports PaperMod's data-theme="dark" and .dark) */
+[data-theme="dark"] .callout-note,
+.dark .callout-note {
+  background: #172554;
+  border-color: #60a5fa;
+}
+[data-theme="dark"] .callout-note .callout-title,
+.dark .callout-note .callout-title { color: #93c5fd; }
+
+[data-theme="dark"] .callout-tip,
+.dark .callout-tip {
+  background: #052e16;
+  border-color: #4ade80;
+}
+[data-theme="dark"] .callout-tip .callout-title,
+.dark .callout-tip .callout-title { color: #86efac; }
+
+[data-theme="dark"] .callout-warning,
+.dark .callout-warning {
+  background: #451a03;
+  border-color: #fbbf24;
+}
+[data-theme="dark"] .callout-warning .callout-title,
+.dark .callout-warning .callout-title { color: #fde68a; }
+
+[data-theme="dark"] .callout-caution,
+.dark .callout-caution {
+  background: #450a0a;
+  border-color: #f87171;
+}
+[data-theme="dark"] .callout-caution .callout-title,
+.dark .callout-caution .callout-title { color: #fca5a5; }
+
