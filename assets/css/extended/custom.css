@@ -135,6 +135,7 @@ body.dark {
   border-bottom: none;
   box-shadow: none;
   opacity: 1;
+  margin-left: -0.25em; /* pulls Edit closer to the | separator */
 }
 
 .post-meta a[href*="github.com"]:hover {
