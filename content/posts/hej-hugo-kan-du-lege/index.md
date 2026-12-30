@@ -1,5 +1,5 @@
 ---
-title: "Hej Hugo, kan du lege?"
+title: "Hej Louie, kan du lege?"
 date: 2026-12-30T11:11:08+01:00
 draft: false
 tags: []
@@ -8,8 +8,8 @@ ShowToc: true
 TocOpen: false
 cover:
   image: "orange-cat-sleeping.jpg"
-  alt: "Louie napping hard"
-  caption: "Louie, hard at work holding down the sofa for the safety of the household."
+  alt: "Louie sover som en sten"
+  caption: "Louie er i fuld gang med det hårde arbejde at holde sofaen nede, så vi andre kan være i sikkerhed."
   relative: false
 ---
 
