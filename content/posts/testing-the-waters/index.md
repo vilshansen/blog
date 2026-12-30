@@ -13,10 +13,4 @@ TocOpen: false
 #   relative: true
 ---
 
-Short intro text here.
-
-<!--more-->
-
-## Section
-
-Write your post here.
+Just testing out new ways to post new posts.
