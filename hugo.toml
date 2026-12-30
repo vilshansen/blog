@@ -17,7 +17,6 @@ buildExpired = false
   description = "Noter om IT-sikkerhed, software, gode øl, natur og alt derimellem."
   author = "Peter Vils Hansen"
   defaultTheme = "dark"
-#  disableThemeToggle = true
 
   ShowReadingTime = true
   ShowShareButtons = false
@@ -30,6 +29,11 @@ buildExpired = false
   ShowToc = true
   TocOpen = false
 
+[params.editPost]
+  URL = "https://github.com/vilshansen/blog/edit/main/content"
+  Text = "Edit"
+  appendFilePath = true
+  
 [params.homeInfoParams]
   Title = "Hej, jeg hedder Peter"
   Content = "Jeg arbejder med softwareudvikling til daglig og bruger en god del af min fritid på at nørde praktisk IT-sikkerhed, anvendt kryptografi og holdbare værktøjer uden unødigt fyld. Ud over det tekniske sætter jeg pris på en mørk porter, klassisk sci-fi og et godt stykke natur i og omkring Silkeborg. Bloggen her er min digitale notesbog til stort og småt, der er værd at vende tilbage til."
